@@ -3,14 +3,14 @@ import { getDayDiff, getWeekday, getWeekdayName, isRecurringOpeningHours } from 
 
 import type { DayGroups, HourGroups, Weekday, WeekdayName } from './types.js';
 
-function getDailyOpeningHours(openingHoursString: ''): null;
+function getDailyOpeningHours(openingHoursString: '' | 'off'): null;
 function getDailyOpeningHours(openingHoursString: string): DayGroups;
 function getDailyOpeningHours(openingHoursString: string): DayGroups | null {
   if (typeof openingHoursString === 'undefined' || openingHoursString === null) {
     throw new Error('openingHoursString is required');
   }
 
-  if (openingHoursString === '') {
+  if (openingHoursString === '' || openingHoursString === 'off') {
     return null;
   }
 

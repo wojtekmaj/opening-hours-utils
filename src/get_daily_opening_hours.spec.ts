@@ -53,6 +53,10 @@ describe('getDailyOpeningHours()', () => {
     expect(result).toEqual(expectedResult);
   });
 
+  it('returns null given "off"', () => {
+    expect(getDailyOpeningHours('off')).toBe(null);
+  });
+
   it('returns null given empty string', () => {
     expect(getDailyOpeningHours('')).toBe(null);
   });
