@@ -40,7 +40,7 @@ function checkHourGroupsForOpenStatus(
 }
 
 function getIsOpenAt(openingHoursString: '', date: Date): null;
-function getIsOpenAt(openingHoursString: 'off', date: Date): true;
+function getIsOpenAt(openingHoursString: 'off', date: Date): false;
 function getIsOpenAt(openingHoursString: '24/7', date: Date): true;
 function getIsOpenAt(openingHoursString: 'open', date: Date): true;
 function getIsOpenAt(openingHoursString: string, date: Date): boolean;

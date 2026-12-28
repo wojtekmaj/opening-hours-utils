@@ -89,7 +89,7 @@ export default function getNextOpenAt(
     throw new Error('date is required');
   }
 
-  if (!openingHoursString) {
+  if (!openingHoursString || openingHoursString === 'off') {
     return null;
   }
 

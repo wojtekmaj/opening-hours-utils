@@ -89,7 +89,7 @@ function parseHourGroups(joinedHourRanges?: string): HourGroup[] {
   return hourRanges.map(toHourGroup).filter(Boolean) as HourGroup[];
 }
 
-function getOpeningHours(openingHoursString: ''): null;
+function getOpeningHours(openingHoursString: '' | 'off'): null;
 function getOpeningHours(openingHoursString: string): OpeningHoursArray;
 function getOpeningHours(openingHoursString: string): OpeningHoursArray | null {
   if (typeof openingHoursString === 'undefined' || openingHoursString === null) {

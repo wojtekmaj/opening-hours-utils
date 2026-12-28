@@ -196,6 +196,10 @@ describe('getNextOpenAt()', () => {
     },
   );
 
+  it('returns null given "off"', () => {
+    expect(getNextOpenAt('off', mondayMorning)).toBe(null);
+  });
+
   it('returns null given empty string', () => {
     expect(getNextOpenAt('', mondayMorning)).toBe(null);
   });
